@@ -1,0 +1,44 @@
+# Frontend (Next.js)
+wavenet-care-admin/node_modules/
+wavenet-care-admin/.next/
+wavenet-care-admin/.env.local
+wavenet-care-admin/.env.*.local
+wavenet-care-admin/out/
+wavenet-care-admin/*.tsbuildinfo
+wavenet-care-admin/.idea/
+
+# Backend (Laravel)
+wavenet-care-api/vendor/
+wavenet-care-api/.env
+wavenet-care-api/.env.*.php
+wavenet-care-api/storage/
+wavenet-care-api/bootstrap/cache/
+wavenet-care-api/.phpunit.result.cache
+wavenet-care-api/database/database.sqlite
+wavenet-care-api/node_modules/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
